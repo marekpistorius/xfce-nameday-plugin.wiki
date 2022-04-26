@@ -1,2 +1,2 @@
-![ScreenShot](https://raw.githubusercontent.com/mmaniu/xfce-nameday-plugin/master/screenshot/img.png) <br />
+![ScreenShot](https://marekpistorius.github.io/xfce-nameday-plugin/images/screenshot.png) <br />
 Welcome to the xfce-nameday-plugin wiki!
